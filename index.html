@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#102c2c"><title>发条小镇 · 网页试玩</title>
+<meta name="description" content="从雪地车站出发，操控狐狸在发条小镇里漫步。">
+<meta property="og:title" content="发条小镇 · 网页试玩"><meta property="og:description" content="在浏览器中打开小镇，或观看实机演示。">
+<meta property="og:image" content="https://wenyou990609-collab.github.io/clockwork-town-walk/town.webp">
+<link rel="stylesheet" href="screen.css"><link rel="icon" href="data:,"></head>
+<body class="home">
+<main class="spread">
+<section class="intro"><div class="intro-copy">
+<h1>发条小镇</h1>
+<p class="lead">从雪地车站出发，和狐狸一起逛小镇。</p>
+<nav class="actions" aria-label="体验方式"><a class="primary" href="town.html">进入小镇 <span aria-hidden="true">↗</span></a>
+<button class="secondary" id="watch" type="button">看实机演示 <span aria-hidden="true">▷</span></button></nav>
+<p class="help">网页单人试玩 · 建议使用电脑键盘和鼠标</p>
+</div><div class="more"><a href="https://github.com/wenyou990609-collab/clockwork-town-walk/releases/download/v0.1.0/ClockworkTown-macOS.zip">下载 Mac 双人版</a><button id="credits" type="button">制作署名</button></div></section>
+<figure class="map"><a href="town.webp" aria-label="查看发条小镇全景原图"><img src="town.webp" alt="雪中的发条小镇全景，铁路车站、集市、钟楼和教堂分布在街道两侧" fetchpriority="high"></a></figure>
+</main>
+<dialog id="movie"><div class="dialog-head"><h2>双人版实机演示</h2><button type="button" data-close>关闭</button></div><video controls playsinline preload="none" src="walk.mp4"></video></dialog>
+<dialog id="authors"><div class="dialog-head"><h2>制作署名</h2><button type="button" data-close>关闭</button></div>
+<p>地图与建筑来自 <a href="https://github.com/Tino466/clockwork-town-models/releases/tag/v0.1.0">Clockwork Town v0.1.0</a>。</p>
+<p>狐狸模型由 PixelMannen 制作，绑定和动画由 tomkranis 制作，AsoboStudio 和 scurest 完成 glTF 转换。游戏调整了角色显示比例、朝向与动作速度。</p>
+<p><a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox">角色来源</a> · <a href="Fox-LICENSE.md">角色许可</a></p><p>使用 <a href="https://godotengine.org/license/">Godot Engine</a> 制作。</p></dialog>
+<script src="home.js"></script></body></html>
